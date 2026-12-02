@@ -1,0 +1,125 @@
+{
+  "workbench.colorTheme": "Default Light Modern",
+  "editor.minimap.enabled": false,
+  "editor.wordWrap": "on",
+  "editor.renderWhitespace": "none",
+  "editor.guides.indentation": false,
+  "editor.fontSize": 13,
+  "editor.lineHeight": 21,
+  "workbench.colorCustomizations": {
+    "editor.background": "#E8E5DE",
+    "editor.foreground": "#26282B",
+    "editor.lineHighlightBackground": "#DDD9D0",
+    "editor.selectionBackground": "#D9CCA8",
+    "editorCursor.foreground": "#9A5600",
+    "editorLineNumber.foreground": "#636870",
+    "editorLineNumber.activeForeground": "#26282B",
+    "sideBar.background": "#DFDCD4",
+    "sideBar.foreground": "#4A4D52",
+    "sideBar.border": "#CCC7BC",
+    "activityBar.background": "#D6D2C9",
+    "activityBar.foreground": "#9A5600",
+    "activityBar.inactiveForeground": "#636870",
+    "titleBar.activeBackground": "#D6D2C9",
+    "titleBar.activeForeground": "#4A4D52",
+    "editorGroupHeader.tabsBackground": "#DFDCD4",
+    "tab.activeBackground": "#E8E5DE",
+    "tab.activeForeground": "#9A5600",
+    "tab.activeBorderTop": "#9A5600",
+    "tab.inactiveBackground": "#DFDCD4",
+    "tab.inactiveForeground": "#636870",
+    "tab.border": "#CCC7BC",
+    "statusBar.background": "#D6D2C9",
+    "statusBar.foreground": "#4A4D52",
+    "statusBar.border": "#CCC7BC"
+  },
+  "editor.tokenColorCustomizations": {
+    "textMateRules": [
+      {
+        "name": "Ferrite — Markdown Headings",
+        "scope": [
+          "markup.heading.markdown",
+          "entity.name.section.markdown",
+          "punctuation.definition.heading.markdown"
+        ],
+        "settings": {
+          "foreground": "#9A5600",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "name": "Ferrite — Markdown Bold",
+        "scope": [
+          "markup.bold.markdown",
+          "punctuation.definition.bold.markdown"
+        ],
+        "settings": {
+          "foreground": "#AD431E",
+          "fontStyle": "bold"
+        }
+      },
+      {
+        "name": "Ferrite — Markdown Italic",
+        "scope": [
+          "markup.italic.markdown",
+          "punctuation.definition.italic.markdown"
+        ],
+        "settings": {
+          "foreground": "#54524C",
+          "fontStyle": "italic"
+        }
+      },
+      {
+        "name": "Ferrite — Markdown Inline Code & Fenced Blocks",
+        "scope": [
+          "markup.inline.raw.string.markdown",
+          "markup.fenced_code.block.markdown",
+          "markup.raw.block.markdown"
+        ],
+        "settings": {
+          "foreground": "#6E5A14"
+        }
+      },
+      {
+        "name": "Ferrite — Markdown Blockquotes",
+        "scope": [
+          "markup.quote.markdown",
+          "punctuation.definition.quote.begin.markdown"
+        ],
+        "settings": {
+          "foreground": "#3F5D3A"
+        }
+      },
+      {
+        "name": "Ferrite — Markdown Links",
+        "scope": [
+          "string.other.link.title.markdown",
+          "markup.underline.link.markdown"
+        ],
+        "settings": {
+          "foreground": "#2B5B75"
+        }
+      },
+      {
+        "name": "Ferrite — Markdown Lists & Horizontal Rules",
+        "scope": [
+          "punctuation.definition.list.begin.markdown",
+          "meta.separator.markdown"
+        ],
+        "settings": {
+          "foreground": "#636870"
+        }
+      },
+      {
+        "name": "Ferrite — Markdown Strikethrough",
+        "scope": [
+          "markup.strikethrough.markdown"
+        ],
+        "settings": {
+          "foreground": "#85827A",
+          "fontStyle": "strikethrough"
+        }
+      }
+    ]
+  }
+}

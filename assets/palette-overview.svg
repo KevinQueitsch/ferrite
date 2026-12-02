@@ -1,0 +1,125 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="330" viewBox="0 0 960 330">
+  <defs>
+    <clipPath id="palClip">
+      <rect x="0" y="0" width="960" height="330" rx="10"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#palClip)">
+    <!-- Dark Band -->
+    <rect x="0" y="0" width="960" height="165" fill="#242629"/>
+    <text x="24" y="34" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="14" font-weight="700" fill="#E6A832">FERRITE DARK</text>
+    <text x="148" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="12" fill="#B8B2A6">Graphite &amp; Amber — Core Tokens</text>
+
+    <g transform="translate(24, 52)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#1E2023" stroke="#34383F"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#242629" stroke="#8A9099" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D8D4CA">Canvas</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#E6A832">#242629</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8A9099">rgb(36, 38, 41)</text>
+    </g>
+    <g transform="translate(156, 52)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#1E2023" stroke="#34383F"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#D8D4CA" stroke="#8A9099" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D8D4CA">Text</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#E6A832">#D8D4CA</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8A9099">rgb(216, 212, 202)</text>
+    </g>
+    <g transform="translate(288, 52)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#1E2023" stroke="#34383F"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#E6A832" stroke="#8A9099" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D8D4CA">Heading</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#E6A832">#E6A832</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8A9099">rgb(230, 168, 50)</text>
+    </g>
+    <g transform="translate(420, 52)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#1E2023" stroke="#34383F"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#E58852" stroke="#8A9099" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D8D4CA">Bold</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#E6A832">#E58852</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8A9099">rgb(229, 136, 82)</text>
+    </g>
+    <g transform="translate(552, 52)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#1E2023" stroke="#34383F"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#CDBE7A" stroke="#8A9099" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D8D4CA">Code</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#E6A832">#CDBE7A</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8A9099">rgb(205, 190, 122)</text>
+    </g>
+    <g transform="translate(684, 52)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#1E2023" stroke="#34383F"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#92AA86" stroke="#8A9099" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D8D4CA">Quote</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#E6A832">#92AA86</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8A9099">rgb(146, 170, 134)</text>
+    </g>
+    <g transform="translate(816, 52)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#1E2023" stroke="#34383F"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#7FA3B8" stroke="#8A9099" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#D8D4CA">Link</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#E6A832">#7FA3B8</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#8A9099">rgb(127, 163, 184)</text>
+    </g>
+
+    <!-- Light Band -->
+    <rect x="0" y="165" width="960" height="165" fill="#E8E5DE"/>
+    <line x1="0" y1="165" x2="960" y2="165" stroke="#8A9099" stroke-opacity="0.35"/>
+    <text x="24" y="194" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="14" font-weight="700" fill="#9A5600">FERRITE LIGHT</text>
+    <text x="148" y="194" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="12" fill="#54524C">Warm Stone &amp; Ochre — Core Tokens</text>
+
+    <g transform="translate(24, 212)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#DFDCD4" stroke="#C5C0B5"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#E8E5DE" stroke="#636870" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#26282B">Canvas</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9A5600">#E8E5DE</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#54524C">rgb(232, 229, 222)</text>
+    </g>
+    <g transform="translate(156, 212)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#DFDCD4" stroke="#C5C0B5"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#26282B" stroke="#636870" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#26282B">Text</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9A5600">#26282B</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#54524C">rgb(38, 40, 43)</text>
+    </g>
+    <g transform="translate(288, 212)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#DFDCD4" stroke="#C5C0B5"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#9A5600" stroke="#636870" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#26282B">Heading</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9A5600">#9A5600</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#54524C">rgb(154, 86, 0)</text>
+    </g>
+    <g transform="translate(420, 212)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#DFDCD4" stroke="#C5C0B5"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#AD431E" stroke="#636870" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#26282B">Bold</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9A5600">#AD431E</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#54524C">rgb(173, 67, 30)</text>
+    </g>
+    <g transform="translate(552, 212)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#DFDCD4" stroke="#C5C0B5"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#6E5A14" stroke="#636870" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#26282B">Code</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9A5600">#6E5A14</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#54524C">rgb(110, 90, 20)</text>
+    </g>
+    <g transform="translate(684, 212)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#DFDCD4" stroke="#C5C0B5"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#3F5D3A" stroke="#636870" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#26282B">Quote</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9A5600">#3F5D3A</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#54524C">rgb(63, 93, 58)</text>
+    </g>
+    <g transform="translate(816, 212)">
+      <rect x="0" y="0" width="122" height="92" rx="6" fill="#DFDCD4" stroke="#C5C0B5"/>
+      <rect x="8" y="8" width="106" height="34" rx="4" fill="#2B5B75" stroke="#636870" stroke-opacity="0.35"/>
+      <text x="10" y="58" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#26282B">Link</text>
+      <text x="10" y="73" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#9A5600">#2B5B75</text>
+      <text x="10" y="85" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" fill="#54524C">rgb(43, 91, 117)</text>
+    </g>
+
+    <rect x="0.5" y="0.5" width="959" height="329" rx="10" fill="none" stroke="#8A9099" stroke-opacity="0.35"/>
+  </g>
+</svg>

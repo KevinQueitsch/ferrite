@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240">
+  <defs>
+    <clipPath id="rounded">
+      <rect x="0" y="0" width="1200" height="240" rx="14"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#rounded)">
+    <!-- Left half: Ferrite Dark -->
+    <rect x="0" y="0" width="600" height="240" fill="#242629"/>
+    <rect x="0" y="0" width="600" height="6" fill="#E6A832"/>
+
+    <!-- Right half: Ferrite Light -->
+    <rect x="600" y="0" width="600" height="240" fill="#E8E5DE"/>
+    <rect x="600" y="0" width="600" height="6" fill="#9A5600"/>
+
+    <!-- Center Hairline -->
+    <line x1="600" y1="0" x2="600" y2="240" stroke="#8A9099" stroke-opacity="0.35" stroke-width="1"/>
+
+    <!-- Left Content -->
+    <text x="56" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="42" font-weight="700" letter-spacing="4" fill="#E6A832">FERRITE</text>
+    <text x="56" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="14" fill="#D8D4CA">DARK · GRAPHITE &amp; AMBER  (#242629)</text>
+    <text x="56" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="15" fill="#B8B2A6">Low-glare matte palette for dark, mixed &amp; standard offices.</text>
+    <text x="56" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="13" fill="#8A9099">No neon · No violet · Built for plain-text &amp; native Markdown</text>
+  <rect x="56" y="178" width="34" height="14" rx="3" fill="#E6A832"/>
+  <rect x="100" y="178" width="34" height="14" rx="3" fill="#E58852"/>
+  <rect x="144" y="178" width="34" height="14" rx="3" fill="#CDBE7A"/>
+  <rect x="188" y="178" width="34" height="14" rx="3" fill="#92AA86"/>
+  <rect x="232" y="178" width="34" height="14" rx="3" fill="#7FA3B8"/>
+
+    <!-- Right Content -->
+    <text x="656" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="42" font-weight="700" letter-spacing="4" fill="#9A5600">FERRITE</text>
+    <text x="656" y="106" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+          font-size="14" fill="#26282B">LIGHT · WARM STONE &amp; OCHRE  (#E8E5DE)</text>
+    <text x="656" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="15" fill="#54524C">Soft paper-tone counterpart for bright daylight environments.</text>
+    <text x="656" y="160" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif"
+          font-size="13" fill="#636870">VS Code · Sublime Text 4 · Portable Hex &amp; RGB specification</text>
+  <rect x="656" y="178" width="34" height="14" rx="3" fill="#9A5600"/>
+  <rect x="700" y="178" width="34" height="14" rx="3" fill="#AD431E"/>
+  <rect x="744" y="178" width="34" height="14" rx="3" fill="#6E5A14"/>
+  <rect x="788" y="178" width="34" height="14" rx="3" fill="#3F5D3A"/>
+  <rect x="832" y="178" width="34" height="14" rx="3" fill="#2B5B75"/>
+
+    <!-- Subtle outer border -->
+    <rect x="0.5" y="0.5" width="1199" height="239" rx="14" fill="none" stroke="#8A9099" stroke-opacity="0.35"/>
+  </g>
+</svg>

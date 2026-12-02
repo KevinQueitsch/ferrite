@@ -1,0 +1,109 @@
+{
+  "name": "Ferrite Light",
+  "author": "Ferrite Theme Contributors",
+  "variables": {
+    "bg_editor": "#E8E5DE",
+    "bg_line": "#DDD9D0",
+    "bg_sel": "#D9CCA8",
+    "fg_text": "#26282B",
+    "fg_heading": "#9A5600",
+    "fg_bold": "#AD431E",
+    "fg_italic": "#54524C",
+    "fg_code": "#6E5A14",
+    "fg_quote": "#3F5D3A",
+    "fg_link": "#2B5B75",
+    "fg_list": "#636870",
+    "fg_strike": "#85827A",
+    "border": "#CCC7BC"
+  },
+  "globals": {
+    "background": "var(bg_editor)",
+    "foreground": "var(fg_text)",
+    "caret": "var(fg_heading)",
+    "line_highlight": "var(bg_line)",
+    "selection": "var(bg_sel)",
+    "selection_border": "var(border)",
+    "gutter": "var(bg_editor)",
+    "gutter_foreground": "var(fg_list)",
+    "guide": "var(border)",
+    "active_guide": "var(fg_list)",
+    "brackets_foreground": "var(fg_heading)",
+    "brackets_options": "underline"
+  },
+  "rules": [
+    {
+      "name": "Markdown — Headings",
+      "scope": "markup.heading, entity.name.section, punctuation.definition.heading",
+      "foreground": "var(fg_heading)",
+      "font_style": "bold"
+    },
+    {
+      "name": "Markdown — Bold",
+      "scope": "markup.bold, punctuation.definition.bold",
+      "foreground": "var(fg_bold)",
+      "font_style": "bold"
+    },
+    {
+      "name": "Markdown — Italic",
+      "scope": "markup.italic, punctuation.definition.italic",
+      "foreground": "var(fg_italic)",
+      "font_style": "italic"
+    },
+    {
+      "name": "Markdown — Inline Code & Code Blocks",
+      "scope": "markup.raw, markup.raw.inline, markup.raw.block, markup.raw.code-fence, punctuation.definition.raw",
+      "foreground": "var(fg_code)"
+    },
+    {
+      "name": "Markdown — Blockquotes",
+      "scope": "markup.quote, punctuation.definition.blockquote",
+      "foreground": "var(fg_quote)"
+    },
+    {
+      "name": "Markdown — Links",
+      "scope": "meta.link, markup.underline.link, string.other.link.title, punctuation.definition.link",
+      "foreground": "var(fg_link)"
+    },
+    {
+      "name": "Markdown — Lists & Horizontal Rules",
+      "scope": "punctuation.definition.list_item, punctuation.definition.list, meta.separator, punctuation.definition.thematic-break",
+      "foreground": "var(fg_list)"
+    },
+    {
+      "name": "Markdown — Strikethrough",
+      "scope": "markup.strikethrough, markup.deleted",
+      "foreground": "var(fg_strike)"
+    },
+    {
+      "name": "General — Comments",
+      "scope": "comment, punctuation.definition.comment",
+      "foreground": "var(fg_italic)",
+      "font_style": "italic"
+    },
+    {
+      "name": "General — Strings",
+      "scope": "string",
+      "foreground": "var(fg_quote)"
+    },
+    {
+      "name": "General — Keywords & Storage",
+      "scope": "keyword, storage",
+      "foreground": "var(fg_bold)"
+    },
+    {
+      "name": "General — Numbers & Constants",
+      "scope": "constant.numeric, constant.language, constant.other",
+      "foreground": "var(fg_code)"
+    },
+    {
+      "name": "General — Entities & Functions",
+      "scope": "entity.name.function, entity.name.class, entity.name.type, support.function",
+      "foreground": "var(fg_heading)"
+    },
+    {
+      "name": "General — Tags & Attributes",
+      "scope": "entity.name.tag, entity.other.attribute-name",
+      "foreground": "var(fg_link)"
+    }
+  ]
+}
